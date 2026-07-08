@@ -10,7 +10,7 @@ print("I'm thinking of a number between 1 and 100!")
 while guess != number:
     guess = int(input("Take a guess: "))
     
-    if guess < number:
+if guess < number:
         print("Too low! Try again.")
     elif guess > number:
         print("Too high! Try again.")
